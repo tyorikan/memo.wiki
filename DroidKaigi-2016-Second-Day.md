@@ -1,4 +1,3 @@
-# Droidkaigi 2016 Second Day
 ## Annotation Processing in Android - @emanuelez
 
 ### What is Java Annotation
